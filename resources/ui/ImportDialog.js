@@ -262,8 +262,13 @@ officeimport.ui.ImportDialog.prototype.getActionProcess = function ( action ) {
 							} ).fail( ( error ) => {
 								this.popPending();
 
+								const errorThrown = error instanceof Error ?
+									error : new Error( error );
+
 								// eslint-disable-next-line no-console
-								console.log( 'error', error );
+								console.error( 'Message: ', errorThrown.message );
+								// eslint-disable-next-line no-console
+								console.error( 'Stacktrace: ', errorThrown.stack );
 
 								const msg = mw.message( 'importofficefiles-ui-analyze-error' ).text();
 								const errorObj = new OO.ui.Error( msg, { recoverable: false } );
