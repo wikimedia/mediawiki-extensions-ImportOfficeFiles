@@ -27,7 +27,15 @@ class FileAnalyzeHandler extends SimpleHandler {
 		$params = $request->getUri()->getQuery();
 		$config = json_decode( $this->decodePath( $params ), true );
 		$title = $config['config']['title'];
-		$structure = $config['config']['structure'];
+
+		// ERM51731 - when the structure checkbox is unchecked, don't propagate
+		// `false` to this REST handler via FileConvertProcessStep since it uses
+		// strict type of `string` for the structure.
+		if ( isset( $config['config']['structure'] ) && !$config['config']['structure'] ) {
+			$structure = '';
+		} else {
+			$structure = $config['config']['structure'];
+		}
 		$conflict = $config['config']['conflict'];
 
 		$context = RequestContext::getMain();
