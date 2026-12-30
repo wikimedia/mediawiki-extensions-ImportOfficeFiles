@@ -6,6 +6,7 @@
 		]
 	},
 	"importofficefiles-desc": "Erlaabt et fir Office-Fichieren als Wiki-Säiten z'importéieren",
+	"importofficefiles-ui-action-import-msword-title": "Säiten op Basis vun engem Microsoft-Word-Fichier uleeën",
 	"importofficefiles-ui-import-dialog-title": "Fichier importéieren",
 	"importofficefiles-ui-import-completed": "Import fäerdeg!",
 	"importofficefiles-ui-import-in-progress": "Import ass am gaangen ...",
@@ -16,6 +17,7 @@
 	"importofficefiles-ui-dialog-action-done": "Fäerdeg",
 	"importofficefiles-ui-dialog-label-select-file": "Fichier eraussichen",
 	"importofficefiles-ui-dialog-configuration-settings-title": "Astellunge fir den Import festleeën",
+	"importofficefiles-ui-dialog-configuration-settings-title-invalid-characters": "Dësen Titel kann net benotzt ginn. Et kënnt en Zeechen dra vir („$1“), dat net erlaabt ass.",
 	"importofficefiles-ui-dialog-configuration-settings-title-invalid-fallback": "Dësen Titel kann net benotzt ginn.",
 	"importofficefiles-ui-dialog-settings-page-title": "Titel",
 	"importofficefiles-ui-dialog-settings-pagetitle-label": "Sicht en Titel fir déi nei Säit",
@@ -27,5 +29,15 @@
 	"importofficefiles-ui-dialog-settings-conflicts-override": "Iwwerschreiwen",
 	"importofficefiles-ui-dialog-preview-title": "Kucken ouni ofzespäicheren",
 	"importofficefiles-ui-dialog-preview-label": "Dës Säite ginn importéiert",
-	"importofficefiles-ui-dialog-preview-action-close": "Zoumaachen"
+	"importofficefiles-api-storage-error-no-available-file": "Keng Fichiere fir eropzelueden disponibel",
+	"importofficefiles-api-storage-error-save-temp": "Keen temporäert Späichere méiglech",
+	"importofficefiles-api-storage-error-no-valid-module": "Kee Modul disponibel, fir dëse Fichier ze traitéieren",
+	"importofficefiles-ui-progress-import-images-step": "Biller ginn importéiert...",
+	"importofficefiles-ui-progress-import-pages-step": "Säite ginn importéiert...",
+	"importofficefiles-ui-progress-remove-files-step": "Temporär Fichiere ginn ewechgemaach...",
+	"importofficefiles-ui-import-error": "Beim Import ass e Feeler geschitt.",
+	"importofficefiles-ui-analyze-error": "De Prozess vum Analyséieren huet aus iergendengem Grond net geklappt.",
+	"importofficefiles-ui-action-import-msword-label": "Neien Import vun engem Word-Fichier",
+	"importofficefiles-ui-dialog-preview-action-close": "Zoumaachen",
+	"importofficefiles-ui-dialog-preview-btn-title": "Virschau"
 }
